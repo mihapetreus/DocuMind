@@ -4,6 +4,9 @@ venv/
 # Vector store database
 vectorstore/
 
+# Private user documents
+documents/
+
 # Python cache files
 __pycache__/
 *.pyc
