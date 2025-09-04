@@ -1,0 +1,9 @@
+# Virtual environment
+venv/
+
+# Vector store database
+vectorstore/
+
+# Python cache files
+__pycache__/
+*.pyc
